@@ -1,13 +1,14 @@
-# Contiguous Memory Allocation (Group 10)
+# Contiguous Memory Allocation (Group 9)
 
 ## Group members
-Abeselom Dereje     0123/17
-Abraham Dicaha      0139/17
-Addis Alemayehu     0182/17
-Alelign Asmamaw     0254/17
-Dawit solomon       0820/17
-Yeabkal Aliyu       2984/17
-
+| Full name | ID |
+|---|---|
+| [abeselom dereje] | [0123/17] |
+| [Abraham Dicaha] | [0139/17] |
+| [Addis Alemayehu] | [0182/17] |
+| [Alelign Asmamaw] | [0254/17] |
+| [Dawit Solomon] | [0820/17] |
+| [Yeabkal Aliyu] | [2984/17] |
 
 ## Description
 A simulator that manages a contiguous memory region (addresses 0 to MAX-1),
@@ -25,13 +26,13 @@ using a doubly linked list of blocks kept in address order.
     make clean
 
 ## Commands
- Command  Meaning 
-
- RQ F/B/W/N  Request with first, best, worst or next fit 
- RL   Release a process 
- C  Compact holes into one 
- STAT  Show memory status 
- X  Exit 
+| Command | Meaning |
+|---|---|
+| RQ name size F/B/W/N | Request with first, best, worst or next fit |
+| RL name | Release a process |
+| C | Compact holes into one |
+| STAT | Show memory status |
+| X | Exit |
 
 ## Additional features
 - Commands and strategy letters are case-insensitive.
