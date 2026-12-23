@@ -1,4 +1,4 @@
-# Contiguous Memory Allocation (Group 9)
+# Contiguous Memory Allocation (Group 10)
 
 ## Group members
 | Full name | ID |
